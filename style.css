@@ -1,0 +1,81 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+main{
+background-color: #000;
+width: 100%;
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+.card{
+    width: 300px;
+    height: 500px;
+    background: white;
+    border-radius: 10px;
+}
+
+
+.proimg{
+    padding: 20px;
+    overflow: hidden;
+
+}
+.proimg img{
+    width: 100%;
+    height: 300px;
+   object-fit: cover;
+   object-position: center;
+   border-radius: 10px;
+   transition: all ease 0.5s;
+  
+}
+.proimg:hover img{
+    transform: scale(1.2);
+    
+}
+.ditles{
+    height: 200px;
+    background-color: #C2938D;
+    text-align: center;
+    border-radius: 0px 0px 10px 10px;
+    
+}
+#name{
+    margin-bottom: 20px;
+     font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    color: bisque;
+    
+}
+#kon{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    color:red;
+}
+.button{
+    border: .5px solid #babababa;
+    padding: 3.5px 30px;
+   background: linear-gradient(135deg, #ff416c, #ff4b2b);
+   margin-top:20px ;
+   font-size: 25px;
+   font-weight: 600;
+   color: white;
+
+
+}
+.button:active{
+    scale: .95;
+}
